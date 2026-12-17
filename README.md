@@ -1,5 +1,7 @@
 # Suma Session Manager
 
+Archives as of 2026-12-17 --- This project was merged into our main Suma repo
+
 **Suma Session Manager** is a tool for modifying data that has previously been submitted to **Suma: A Space Assessment Toolkit** (https://github.com/cazzerson/Suma). Suma is a space usage/statistics package; it natively does not allow users to delete or modify data once it has been submitted. This session manager allows the user to "delete" (actually hide from reporting) or to alter the timestamps on individual sessions. 
 
 **Note:** The good folks who wrote **Suma** very deliberately elected not to offer functions that delete or alter the data once submitted. Suma Session Manager does all sorts of things they didn't intend. I respect their original decision making and offer this project for other Suma users who want more flexibility. Remember: with great power comes great responsibility. 
